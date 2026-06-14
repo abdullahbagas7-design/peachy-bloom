@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1",
+    "name": "Peachy Dream",
+    "price": 85000,
+    "description": "Desain kuku dengan nuansa peach yang lembut, cocok untuk look daily yang fresh dan manis.",
+    "sizes": ["XS", "S", "M", "Custom"],
+    "imageUrl": "/images/1onnie-nail-art-1413856_1920.jpg"
+  },
+  {
+    "id": "2",
+    "name": "Bloom Sparkle",
+    "price": 95000,
+    "description": "Kuku dengan aksen glitter dan bunga yang membuat kamu bersinar di setiap kesempatan.",
+    "sizes": ["XS", "S", "M", "Custom"],
+    "imageUrl": "/images/afsharonatias-nails-3975643_1920.jpg"
+  },
+  {
+    "id": "3",
+    "name": "Neon Vibes",
+    "price": 90000,
+    "description": "Desain bold dengan warna neon pink yang kece, perfect untuk yang suka tampil beda!",
+    "sizes": ["XS", "S", "M", "Custom"],
+    "imageUrl": "/images/mounthive-nail-art-5653458_1920.jpg"
+  },
+  {
+    "id": "4",
+    "name": "Pastel Serenity",
+    "price": 88000,
+    "description": "Desain soft dengan warna-warna pastel yang menenangkan, cocok untuk semua suasana.",
+    "sizes": ["XS", "S", "M", "Custom"],
+    "imageUrl": "/images/mounthive-nail-art-5653459_1920.jpg"
+  },
+  {
+    "id": "5",
+    "name": "Elegant Red",
+    "price": 92000,
+    "description": "Kuku merah elegan yang selalu timeless, cocok untuk acara formal maupun santai.",
+    "sizes": ["XS", "S", "M", "Custom"],
+    "imageUrl": "/images/u_7keszcdkwo-nail-polish-7480029_1920.jpg"
+  },
+  {
+    "id": "6",
+    "name": "Natural Beauty",
+    "price": 80000,
+    "description": "Desain natural yang simple namun tetap cantik, perfect untuk daily wear.",
+    "sizes": ["XS", "S", "M", "Custom"],
+    "imageUrl": "/images/werni-hand-221630_1920.jpg"
+  }
+]
