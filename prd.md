@@ -1,6 +1,6 @@
 PRD Lengkap (Revisi & Penyempurnaan)
 1. Tujuan Proyek
-Membangun landing page katalog digital yang eye-catching dan mencerminkan identitas brand Peachy Bloom (Press On Nails) untuk memudahkan calon pelanggan memilih desain kuku dan melakukan pemesanan via WhatsApp.
+Membangun landing page katalog digital yang eye-catching dan mencerminkan identitas brand Peachy Bloom (Press On Nails dan jasa nail art yang bisa home service) untuk memudahkan calon pelanggan memilih desain kuku, booking jasa nail art, dan melakukan pemesanan via WhatsApp.
 2. Spesifikasi Fitur Utama
 Loading Screen: Animasi full-screen berwarna pink dengan logo Peachy Bloom di tengah (efek pop-up). Durasi 1.5–2 detik sebelum transisi mulus ke halaman utama.
 Navigation Bar: Fixed di atas dengan logo Peachy Bloom (1 baris mendatar). Menggunakan glass-effect atau solid border khas Neo-Brutalism.

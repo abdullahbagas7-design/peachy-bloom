@@ -1,32 +1,83 @@
 @import "tailwindcss";
 
+@theme {
+  --color-peachy-bg: #fdf2f8;
+  --color-peachy-navy: #1e1b4b;
+  --color-peachy-pink: #ec4899;
+  --color-peachy-pink-light: #fce7f3;
+  --color-peachy-amber: #f59e0b;
+  --font-serif: var(--font-playfair), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-dm-sans), system-ui, -apple-system, sans-serif;
+}
+
 :root {
   --background: #fdf2f8;
   --foreground: #1e1b4b;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #fdf2f8;
-    --foreground: #1e1b4b;
-  }
+  --accent: #ec4899;
+  --accent-light: #fce7f3;
+  --border: #1e1b4b;
+  --shadow-color: #1e1b4b;
 }
 
 body {
   color: var(--foreground);
   background: var(--background);
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
-    Roboto, sans-serif;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-serif);
+  letter-spacing: -0.02em;
 }
 
 @layer utilities {
   .text-balance {
     text-wrap: balance;
   }
+
   .neo-brutal-shadow {
-    box-shadow: 6px 6px 0px #1e1b4b;
+    box-shadow: 6px 6px 0px var(--shadow-color);
   }
+
+  .neo-brutal-shadow-sm {
+    box-shadow: 4px 4px 0px var(--shadow-color);
+  }
+
   .neo-brutal-border {
-    border: 4px solid #1e1b4b;
+    border: 4px solid var(--border);
+  }
+
+  .section-heading {
+    @apply text-3xl md:text-4xl font-bold text-[#1e1b4b] text-center mb-4;
+  }
+
+  .section-subheading {
+    @apply text-center text-[#1e1b4b]/70 text-lg md:text-xl max-w-2xl mx-auto mb-14 md:mb-16 leading-relaxed;
+  }
+
+  .section-spacing {
+    @apply mb-24 md:mb-28;
+  }
+
+  .neo-card {
+    @apply bg-white rounded-2xl border-4 border-[#1e1b4b] shadow-[6px_6px_0px_#1e1b4b]
+      hover:translate-x-1 hover:translate-y-1 hover:shadow-[4px_4px_0px_#1e1b4b] transition-all;
+  }
+
+  .neo-btn {
+    @apply inline-flex items-center justify-center px-8 py-4 bg-[#ec4899] text-white font-bold
+      rounded-full border-4 border-[#1e1b4b] shadow-[4px_4px_0px_#1e1b4b]
+      hover:translate-x-1 hover:translate-y-1 hover:shadow-[2px_2px_0px_#1e1b4b] transition-all;
+  }
+
+  .neo-btn-outline {
+    @apply inline-flex items-center justify-center px-8 py-4 bg-white text-[#1e1b4b] font-bold
+      rounded-full border-4 border-[#1e1b4b] shadow-[4px_4px_0px_#1e1b4b]
+      hover:translate-x-1 hover:translate-y-1 hover:shadow-[2px_2px_0px_#1e1b4b] transition-all;
   }
 }
